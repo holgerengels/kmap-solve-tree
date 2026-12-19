@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "lit": "^2.5.0",
-    "katex": "^0.16.4"
+    "katex": "^0.18.2"
   },
   "devDependencies": {
     "@open-wc/eslint-config": "^4.3.0",
